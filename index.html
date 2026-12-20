@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAG Brand | Schoonmaakbedrijf Maassluis</title>
+  <meta name="description" content="Professioneel schoonmaakbedrijf in Maassluis. Huishoudelijke schoonmaak, diepe schoonmaak en schoonmaak na verhuizing. Vraag vandaag een prijsopgave aan!">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #1e293b;
+      line-height: 1.6;
+      background: #ffffff;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.5px;
+    }
+    .logo span { color: #0ea5e9; }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a {
+      text-decoration: none;
+      color: #475569;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: #0ea5e9; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #f0fdf4 100%);
+      padding: 90px 0 80px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #475569;
+      max-width: 600px;
+      margin: 0 auto 35px;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: #0ea5e9;
+      color: #ffffff;
+      padding: 16px 36px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: all 0.2s;
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.3);
+    }
+    .btn-primary:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(14, 165, 233, 0.4);
+    }
+
+    /* Services */
+    .services { padding: 80px 0; background: #ffffff; }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 12px;
+    }
+    .section-sub {
+      text-align: center;
+      color: #64748b;
+      margin-bottom: 50px;
+      font-size: 1.05rem;
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+    .service-card {
+      background: #f8fafc;
+      padding: 32px 24px;
+      border-radius: 16px;
+      border: 1px solid #e2e8f0;
+      transition: all 0.25s;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+      border-color: #bae6fd;
+    }
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+    .service-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .service-card p {
+      font-size: 0.95rem;
+      color: #64748b;
+    }
+
+    /* Why Us */
+    .why-us {
+      background: #f0f9ff;
+      padding: 80px 0;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 32px;
+      margin-top: 40px;
+    }
+    .feature {
+      text-align: center;
+    }
+    .feature-icon {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+    }
+    .feature h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    .feature p {
+      font-size: 0.92rem;
+      color: #64748b;
+    }
+
+    /* CTA Banner */
+    .cta-banner {
+      background: #0ea5e9;
+      color: #ffffff;
+      text-align: center;
+      padding: 60px 24px;
+    }
+    .cta-banner h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .cta-banner p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-bottom: 28px;
+    }
+    .btn-white {
+      display: inline-block;
+      background: #ffffff;
+      color: #0284c7;
+      padding: 16px 36px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: all 0.2s;
+    }
+    .btn-white:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 40px 0 30px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    footer p { margin-bottom: 8px; }
+    footer a { color: #38bdf8; text-decoration: none; }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 2rem; }
+      .nav-links { display: none; }
+      .hero { padding: 60px 0 50px; }
+      .services, .why-us { padding: 50px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="logo">WAG<span>Brand</span></div>
+      <ul class="nav-links">
+        <li><a href="#diensten">Diensten</a></li>
+        <li><a href="#waarom">Waarom wij</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Schoonmaakbedrijf in Maassluis</h1>
+      <p>Professionele huishoudelijke schoonmaak, diepe schoonmaak en schoonmaak na verhuizing. Nauwkeurig, flexibel en tegen een eerlijke prijs.</p>
+      <a href="https://wa.me/31687131245" class="btn-primary">📱 Vraag een prijsopgave aan</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="diensten">
+    <div class="container">
+      <h2 class="section-title">Onze diensten</h2>
+      <p class="section-sub">Alles wat u nodig heeft voor een schoon en fris huis</p>
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-icon">🧹</div>
+          <h3>Huishoudelijke schoonmaak</h3>
+          <p>Regelmatige schoonmaak van uw huis, wekelijks of twee keer per maand.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✨</div>
+          <h3>Diepe schoonmaak</h3>
+          <p>Een grondige schoonmaak van alle hoeken en kieren in uw woning.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📦</div>
+          <h3>Schoonmaak na verhuizing</h3>
+          <p>Wij maken uw oude of nieuwe woning helemaal schoon voor of na de verhuizing.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🪟</div>
+          <h3>Schoonmaak van ramen</h3>
+          <p>Streeploze ramen binnen en buiten voor een heldere uitstraling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="why-us" id="waarom">
+    <div class="container">
+      <h2 class="section-title">Waarom WAG Brand?</h2>
+      <p class="section-sub">Uw betrouwbare partner in Maassluis en omgeving</p>
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon">🚴</div>
+          <h4>Snel ter plaatse</h4>
+          <p>Wij komen met de elektrische fiets – snel, flexibel en milieuvriendelijk.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💶</div>
+          <h4>Eerlijke prijs</h4>
+          <p>Duidelijke prijzen zonder verrassingen achteraf.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">✔️</div>
+          <h4>Nauwkeurig werk</h4>
+          <p>Wij besteden aandacht aan elk detail, van vloer tot plafond.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🤝</div>
+          <h4>Persoonlijke service</h4>
+          <p>Direct contact, geen callcenter. U spreekt altijd met de schoonmaker zelf.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner" id="contact">
+    <div class="container">
+      <h2>Klaar voor een schoon huis?</h2>
+      <p>Neem vandaag nog contact op voor een vrijblijvende prijsopgave.</p>
+      <a href="https://wa.me/31687131245" class="btn-white">📱 WhatsApp ons direct</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>WAG Brand</strong> – Schoonmaakbedrijf in Maassluis</p>
+      <p>📞 <a href="tel:+31687131245">+31 6 87 13 12 45</a> | 📧 <a href="mailto:sajjadpoyag786@gmail.com">sajjadpoyag786@gmail.com</a></p>
+      <p>Servicegebied: Maassluis, Vlaardingen, Schiedam en omgeving</p>
+      <p style="margin-top: 16px; font-size: 0.8rem;">© 2026 WAG Brand. Alle rechten voorbehouden.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
